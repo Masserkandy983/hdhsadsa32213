@@ -34,14 +34,12 @@ function HomePage() {
             transition={{ duration: 0.3 }}
             className="fixed inset-0 z-[10000] flex items-center justify-center bg-white"
           >
-            <div className="relative w-full h-full flex flex-col items-center justify-center bg-white">
-              <div className="relative w-[500px] h-[500px] md:w-[800px] md:h-[800px]">
-                <img
-                  src="/loading-logo.gif"
-                  alt="Loading..."
-                  className="w-full h-full object-contain"
-                />
-              </div>
+            <div className="relative w-full h-full flex items-center justify-center bg-white">
+              <img
+                src="/loading-logo.gif"
+                alt="Loading..."
+                className="w-[300px] md:w-[400px] h-auto object-contain"
+              />
             </div>
           </motion.div>
         )}
