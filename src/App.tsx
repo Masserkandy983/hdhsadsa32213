@@ -38,7 +38,7 @@ function HomePage() {
               <img
                 src="/loading-logo.gif"
                 alt="Loading..."
-                className="w-[300px] md:w-[400px] h-auto object-contain"
+                className="w-[500px] md:w-[800px] max-w-[90vw] h-auto object-contain"
               />
             </div>
           </motion.div>
