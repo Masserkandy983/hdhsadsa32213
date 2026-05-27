@@ -8,9 +8,22 @@
   </head>
   <body class="bg-white text-black">
     <div id="root">
+      <style>
+        .loading-wrapper {
+          position: relative;
+          width: 500px;
+          height: 500px;
+        }
+        @media (min-width: 768px) {
+          .loading-wrapper {
+            width: 800px;
+            height: 800px;
+          }
+        }
+      </style>
       <div style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background-color: white; z-index: 10000;">
-        <div style="width: 100%; max-width: 500px; padding: 20px;">
-          <img src="/loading-logo.gif" alt="Loading..." style="width: 100%; height: auto; object-fit: contain;" />
+        <div class="loading-wrapper">
+          <img src="/loading-logo.gif" alt="Loading..." style="position: absolute; height: 100%; width: 100%; left: 0; top: 0; object-fit: contain; color: transparent;" />
         </div>
       </div>
     </div>
